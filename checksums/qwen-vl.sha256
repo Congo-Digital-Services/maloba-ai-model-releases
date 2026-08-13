@@ -1,0 +1,11 @@
+# Source repo: Congo-digital-service/qwen-vl-lingala-qlora-adaptaters-vf
+# Commit: e2825e0a1ef07231d6f5f865e8518d700cdf2726
+de5739d588732e062c557b52f9e2a379e965307d9cf2167a5ea7128fc8db1bed  qwen-vl-lingala-qlora-adaptaters-vf/adapter_model.safetensors
+
+# Source repo: Congo-digital-service/qwen-vl-lingala-qlora-vf
+# Commit: 5d96232480e33d5075fe222ec7c264a07d44d871
+0b7a8e59a916266c95cd23d59067b32e774ba46f8e3c5607b0c3e330df269863  qwen-vl-lingala-qlora-vf/model.safetensors
+
+# Source repo: Congo-digital-service/qwen-vl-lingala-qlora
+# Commit: 20e7906be0f49d814a30d4420f2b7cd5ede5b555
+1560b14779228d821aba440df81bb5bc311e522d608c39a63b24742330211c4f  qwen-vl-lingala-qlora/adapter_model.safetensors

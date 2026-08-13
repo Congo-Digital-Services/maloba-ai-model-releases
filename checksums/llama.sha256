@@ -1,0 +1,11 @@
+# Source repo: Congo-digital-service/Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-v2
+# Commit: 55fd9104167537a6db6d637a812aab72b0a75882
+b0ad61dadd659cde1dc969374858227df3e451e62f408cc385857a7ee405e0f4  Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-v2/model.safetensors
+
+# Source repo: Congo-digital-service/Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-vf
+# Commit: 0fb5e4c5aaf8a065dc35cccd97c6e8713127a69a
+3e0c3edeabcafa1a28438abbf0046186af0e1a15fe28cd18a72642fed39a2f9b  Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-vf/model.safetensors
+
+# Source repo: Congo-digital-service/Llama-3.1-8B-Instruct-Lingala-QLoRA-adapters
+# Commit: 21a7f7eaf04434d06d24120b047aaa73dc98ee0b
+b2d9a04686503e50664aac29b366c706d7be5d87aed977a530b287d6d0cd94d8  Llama-3.1-8B-Instruct-Lingala-QLoRA-adapters/adapter_model.safetensors

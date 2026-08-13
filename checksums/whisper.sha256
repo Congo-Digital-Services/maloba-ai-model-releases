@@ -1,0 +1,8 @@
+# Source repo: Congo-digital-service/whisper-small-lingala-qlora-adapters
+# Commit: 7359eef689b78bb64453dd93c878ecb2bf3b6956
+a0ceb2f1e9c61be460d993889a713369f6349b617a70fc2266f7f4903f0eff34  whisper-small-lingala-qlora-adapters/adapter_model.safetensors
+04a11062cf5ace24b4ce6689081302780516499338726f6df7ce18ceb18046af  whisper-small-lingala-qlora-adapters/training_args.bin
+
+# Source repo: Congo-digital-service/whisper-small-lingala-qlora-merged
+# Commit: 252e9fd85d2045c989584c64f4f2904b85133e02
+38143887b0b698438e195cfa2d1c7886a1104d36d3b21191ae3d49b414bd882e  whisper-small-lingala-qlora-merged/model.safetensors
